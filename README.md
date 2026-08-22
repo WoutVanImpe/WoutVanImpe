@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Wout and I'm a third-year Multimedia and Creative Technology student at Erasmushogeschool Brussels, specializing in Front-End Development.</p>
+<p align="left">My name is Wout and I'm a passionate <strong>Junior Full-Stack & Frontend Developer</strong> and recent Multimedia & Creative Technology graduate from Erasmushogeschool Brussels.</p>
 
 ###
 
@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ I officially started my coding journey in 2023 when I began studying Multimedia and Creative Technology, but my curiosity for code started much earlier. As a kid, I loved experimenting with Scratch and CodeCombat.<br><br>📚 I'm currently diving into Angular and Next.js, expanding my front-end development skills.<br><br>🎯 I love to experiment with code, making my projects interactive and playful.<br><br>✉️ You can reach me anytime at <a href="mailto:wout.van.impe@student.ehb.be">wout.van.impe@student.ehb.be</a></p>
+<p align="left">💡 Passionate about building fast, intuitive web applications and creating playful, interactive user experiences.<br><br>🛠️ Primary focus on <strong>React</strong>, <strong>TypeScript</strong>, and <strong>Node.js</strong>, with a solid foundation in modern web tooling, <strong>Docker</strong>, and exploring frameworks like Vue and Angular.<br><br>✉️ Want to collaborate or have a chat? Reach me via <a href="mailto:woutvi@telenet.be">email</a></p>
 
 ###
 
