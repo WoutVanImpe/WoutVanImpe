@@ -4,13 +4,15 @@
 
 <p align="left">My name is Wout and I'm a passionate <strong>Junior Full-Stack & Frontend Developer</strong> and recent Multimedia & Creative Technology graduate from Erasmushogeschool Brussels.</p>
 
+View my [portfolio](https://woutvanimpe.github.io/Portfolio/)!
+
 ###
 
 <h2 align="left">About me</h2>
 
 ###
 
-<p align="left">💡 Passionate about building fast, intuitive web applications and creating playful, interactive user experiences.<br><br>🛠️ Primary focus on <strong>React</strong>, <strong>TypeScript</strong>, and <strong>Node.js</strong>, with a solid foundation in modern web tooling, <strong>Docker</strong>, and exploring frameworks like Vue and Angular.<br><br>✉️ Want to collaborate or have a chat? Reach me via <a href="mailto:woutvi@telenet.be">email</a></p>
+<p align="left">💡 Passionate about building fast, intuitive web applications and creating playful, interactive user experiences.<br><br>🛠️ Primary focus on <strong>React</strong>, <strong>TypeScript</strong>, and <strong>Node.js</strong>, with a solid foundation in modern web tooling, <strong>Docker</strong>, and exploring frameworks like Vue and Angular.</p>
 
 ###
 
